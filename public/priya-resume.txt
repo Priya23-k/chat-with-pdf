@@ -1,0 +1,39 @@
+@"
+PRIYA KACHHADIYA
+Surat, Gujarat | +91 8128142331 | kachhadiyapriya02@gmail.com
+
+SUMMARY
+Hi, I'm Priya Kachhadiya, a B.Tech Computer Science student passionate about building intuitive and efficient web applications. Proficient in HTML, CSS, JavaScript, and the MERN stack, with hands-on experience from academic projects and internships.
+
+EXPERIENCE
+Web Developer Intern - TRIWIZARD (May 2024 - Jun 2024)
+Collaborated with a team to design, develop, and deploy responsive web applications using Laravel. Implemented interactive UI components and optimized front-end performance.
+
+Full Stack Developer Intern - Crystal Infotech (Dec 2024 - Jun 2025)
+Developed and maintained full-stack web applications using EJS, Node.js, and MongoDB. Designed and integrated RESTful APIs. Implemented authentication, authorization, and secure data handling using JWT.
+
+TECHNICAL SKILLS
+Languages: HTML, CSS, Bootstrap, JavaScript
+Frameworks: React JS, EJS, Node JS, Express JS
+Database: MongoDB, MySQL, Firebase
+Tools: Git/GitHub, Vercel
+
+PROJECTS
+OJAS Donation Network (Jun 2024 - Aug 2024)
+Web platform connecting donors, NGOs, and volunteers. Built with Node.js, Express.js, EJS, MongoDB, and JavaScript.
+
+Temp Number Web Application (Jan 2025 - Apr 2025)
+Web app for temporary phone numbers using SMSPVA API. Built with Node.js, Express.js, EJS, MongoDB.
+
+Sentry SPA Project - Crystal Infotech (Apr 2025 - Jun 2025)
+Developed new page with responsive UI. Built RESTful APIs using Node.js and Express. Added dynamic pagination.
+
+EDUCATION
+BTech Computer Engineering (2021-2025)
+Chhotubhai Gopalbhai Institute of Technology, Uka Tarsadia University
+CGPA: 7.64
+
+Higher Secondary Education (2019-2021)
+Shree B.N Virani Higher Secondary Girls School
+Percentage: 74.30%
+"@ | Set-Content -Path "public\priya-resume.txt" -Encoding UTF8

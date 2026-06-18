@@ -1,0 +1,31 @@
+﻿PRIYA KACHHADIYA
+Surat, Gujarat | +91 8128142331 | kachhadiyapriya02@gmail.com | LinkedIn | GitHub
+SUMMARY
+Hi, I'm Priya Kachhadiya, a B.Tech Computer Science student passionate about building intuitive and efficient web applications. I'm proficient in HTML, CSS, JavaScript, and the MERN stack, with hands-on experience from academic projects and internships.
+EXPERIENCE
+Web Developer (Intern) - TRIWIZARD May 2024 - Jun 2024
+Collaborated with a team of developers to design, develop, and deploy responsive web applications using Laravel. Implemented interactive UI components and optimized front-end performance to enhance user experience.
+Full Stack Developer (Intern) - Crystal Infotech Dec 2024 - Jun 2025
+Developed and maintained full-stack web applications using Ejs, Node.js, and MongoDB, ensuring high performance and scalability. Designed and integrated RESTful APIs for seamless communication between frontend and backend services. Implemented authentication, authorization, and secure data handling practices using JWT.
+TECHNICAL SKILLS
+Programing Languages: HTML, CSS, Bootstrap, JavaScript
+Technologies/Framework/Libraries: React JS, EJS, Node JS, Express JS
+Database: MongoDB, MySQL, Firebase
+Other Skills: Git/GitHub, Vercel
+PROJECTS
+OJAS - Donation Network Website Jun 2024 - Aug 2024
+Tech Stack: Node.js, Express.js, EJS, MongoDB, JavaScript, Secure Payment Gateway
+Developed a web platform connecting donors, NGOs, and volunteers, enabling monetary and item donations, volunteer registration, and NGO profile management. Built backend with Node.js and Express.js to handle donation processing, NGO verification, volunteer matching, and real-time tracking of contributions. Designed an intuitive EJS-based interface for browsing NGOs, tracking donations, applying for volunteer opportunities, and ensuring smooth user engagement.
+Temp Number Web Application Jan 2025 - Apr 2025
+Tech Stack: Node.js, Express.js, EJS, MongoDB, JavaScript, SMSPVA API
+Developed a web app enabling users to activate temporary phone numbers for SMS verification using the SMSPVA API. Built backend with Node.js and Express.js to manage SMS retrieval, wallet balance deduction, and transaction logging in real time. Designed an intuitive EJS-based interface for activation tracking, balance display, and smooth user interaction.
+Sentry SPA Project (Live Project) - Crystal Infotech Apr 2025 - Jun 2025
+Tech Stack: EJS, Node.js, Express.js, Firebase
+Developed and integrated a new page using EJS with a focus on responsive UI and smooth user experience. Built and integrated RESTful APIs using Node.js and Express to handle backend operations. Added dynamic pagination for efficient data display and improved frontend performance.
+EDUCATION
+BTech Computer Engineering (2021-2025)
+Chhotubhai Gopalbhai Institute of Technology, Uka Tarsadia University
+CGPA: 7.64
+Secondary and Higher Secondary Education (2019-2021)
+Shree B.N Virani higher secondary girls school
+Percentage: 74.30%

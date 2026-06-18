@@ -1,0 +1,10 @@
+﻿ChatPDF is a document analysis tool that uses AI to answer questions.
+Users can upload documents and chat with them in real time.
+The system extracts text from documents and creates embeddings.
+These embeddings allow semantic search of the document content.
+When a user asks a question, the AI finds relevant passages.
+It then generates an answer with citations to specific pages.
+ChatPDF supports multiple file formats for document uploads.
+The application is built with Next.js and MongoDB.
+Future updates will add document comparison features.
+Users will be able to compare two documents side by side.

@@ -34,3 +34,19 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+
+## Architecture Decisions
+
+- **MongoDB over PostgreSQL**: Document-based storage perfectly 
+  matches chat message structure. Embedded chunks array 
+  eliminates joins for vector search.
+  
+- **JWT from scratch**: No Auth0/NextAuth. Implemented complete 
+  auth flow to demonstrate security fundamentals.
+  
+- **GridFS**: Stored files directly in MongoDB instead of S3, 
+  simplifying infrastructure to a single database dependency.
+  
+- **Custom embedding pipeline**: Batch processing with 
+  text-embedding-3-small for cost optimization (~$0.02 per 100 pages)
